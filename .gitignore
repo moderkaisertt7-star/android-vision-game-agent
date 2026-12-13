@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+bot_alert.json
+candy_memory.json
+alert_screen*.png
+check_*.png
+test_*.png
+hud_crop.png
+moves_crop.png
